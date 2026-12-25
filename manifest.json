@@ -1,0 +1,8 @@
+{
+  "name": "MangoChess",
+  "short_name": "MangoChess",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6efe2",
+  "theme_color": "#d97724"
+}
